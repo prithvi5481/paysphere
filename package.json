@@ -21,7 +21,7 @@
     "clsx": "^2.1.1",
     "dwolla-v2": "^3.4.0",
     "lucide-react": "^0.479.0",
-    "next": "15.2.2",
+    "next": "15.2.8",
     "node-appwrite": "^15.0.1",
     "plaid": "^31.1.0",
     "query-string": "^9.1.1",
